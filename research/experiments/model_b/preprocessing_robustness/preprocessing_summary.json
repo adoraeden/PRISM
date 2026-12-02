@@ -1,0 +1,90 @@
+{
+  "experiment": "Model B preprocessing robustness",
+  "checkpoint": "/content/drive/MyDrive/PRISM-results/augmentation_jpeg/checkpoints/best_cifake_cnn.pt",
+  "checkpoint_epoch": 6,
+  "image_count": 400,
+  "threshold": 0.5,
+  "image_size": 64,
+  "conditions": {
+    "original": {
+      "accuracy": 0.5275,
+      "balanced_accuracy": 0.5275,
+      "precision": 0.5168195718654435,
+      "ai_recall": 0.845,
+      "real_specificity": 0.21,
+      "f1": 0.6413662239089184,
+      "confusion_matrix": [
+        [
+          42,
+          158
+        ],
+        [
+          31,
+          169
+        ]
+      ],
+      "predicted_ai": 327,
+      "predicted_real": 73
+    },
+    "jpeg_q95": {
+      "accuracy": 0.525,
+      "balanced_accuracy": 0.525,
+      "precision": 0.5152439024390244,
+      "ai_recall": 0.845,
+      "real_specificity": 0.205,
+      "f1": 0.640151515151515,
+      "confusion_matrix": [
+        [
+          41,
+          159
+        ],
+        [
+          31,
+          169
+        ]
+      ],
+      "predicted_ai": 328,
+      "predicted_real": 72
+    },
+    "jpeg_q75": {
+      "accuracy": 0.5275,
+      "balanced_accuracy": 0.5275,
+      "precision": 0.5168195718654435,
+      "ai_recall": 0.845,
+      "real_specificity": 0.21,
+      "f1": 0.6413662239089184,
+      "confusion_matrix": [
+        [
+          42,
+          158
+        ],
+        [
+          31,
+          169
+        ]
+      ],
+      "predicted_ai": 327,
+      "predicted_real": 73
+    },
+    "png": {
+      "accuracy": 0.5275,
+      "balanced_accuracy": 0.5275,
+      "precision": 0.5168195718654435,
+      "ai_recall": 0.845,
+      "real_specificity": 0.21,
+      "f1": 0.6413662239089184,
+      "confusion_matrix": [
+        [
+          42,
+          158
+        ],
+        [
+          31,
+          169
+        ]
+      ],
+      "predicted_ai": 327,
+      "predicted_real": 73
+    }
+  }
+}
