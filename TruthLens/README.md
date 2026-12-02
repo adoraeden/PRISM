@@ -1,4 +1,4 @@
-﻿# TruthLens: Multimodal Deepfake & Synthetic Media Forensic Engine
+# TruthLens: Multimodal Deepfake & Synthetic Media Forensic Engine
 
 [![Hackathon](https://img.shields.io/badge/NEURAL%20STORM%202026-FT--02%20Synthetic%20Media-blue.svg)](https://github.com/adoraeden/Truthlens)
 [![Frontend](https://img.shields.io/badge/Frontend-React%2019%20%7C%20Vite%208%20%7C%20Tailwind%204-61DAFB.svg)](frontend/)
@@ -15,23 +15,19 @@ It provides newsrooms, digital forensic analysts, and platforms with an assistiv
 - Adora Eden
 
 ---
+
 ## Competition Achievement
 
 **NEURAL STORM 2026 — 98th Rank out of 329 participating teams**
 
 TruthLens was developed for Problem Statement FT-02: Deepfake & Synthetic Media Detection.
 
----
 ## Demo Video
 
 Watch the complete TruthLens demonstration, covering the image, audio, and video detection workflows, forensic analysis, and project architecture.
 
-Watch the TruthLens Demo: https://drive.google.com/file/d/1g4pe0x7OaICENe-HBYVsj1mlpCGY0JVy/view?usp=sharing
+[Watch the TruthLens Demo](https://drive.google.com/file/d/1g4pe0x7OaICENe-HBYVsj1mlpCGY0JVy/view?usp=sharing)
 
----
-
---
-# TruthLens: Multimodal Deepfake & Synthetic Media Forensic Engine
 ---
 
 ## 1. Problem Statement & Motivation
@@ -139,6 +135,7 @@ flowchart TD
 ![TruthLens Dashboard](docs/screenshots/dashboard.png)
 
 ### 4.2 Image Forensics
+
 **Image Upload**
 ![Image Forensics Upload](docs/screenshots/image-forensics-1.png)
 
@@ -149,6 +146,7 @@ flowchart TD
 ![Image Forensics Heatmap](docs/screenshots/image-forensics-3.png)
 
 ### 4.3 Audio Lab
+
 **Audio Upload**
 ![Audio Upload](docs/screenshots/audio-lab-1.png)
 
@@ -156,6 +154,7 @@ flowchart TD
 ![Audio Analysis](docs/screenshots/audio-lab-2.png)
 
 ### 4.4 Video Lab
+
 **Video Upload**
 ![Video Upload](docs/screenshots/video-lab-1.png)
 
@@ -167,6 +166,7 @@ flowchart TD
 
 ### 4.6 System Methodology
 ![System Methodology](docs/screenshots/system-methodology.png)
+
 ---
 
 ## 5. Measured Evaluation Results & Limitations
@@ -223,10 +223,11 @@ Results vary by generator architecture, and performance on this sample does not 
 
 ### 1. Backend Setup
 
-Navigate to the repository root:
+Open PowerShell in the repository (the directory containing the `TruthLens` folder and the root `README.md`). The commands below discover that directory from Git, so they do not depend on a particular Windows username or clone location.
 
 ```powershell
-Set-Location 'C:\Users\adora\DeepfakeLab'
+$repoRoot = (git rev-parse --show-toplevel).Trim()
+Set-Location $repoRoot
 ```
 
 Create a virtual environment if one does not already exist:
@@ -253,7 +254,7 @@ Start the FastAPI backend:
 $env:TRUTHLENS_IMAGE_LOGIT_THRESHOLD = "0.0"
 $env:TRUTHLENS_PELLA_MIN_RAM_GB = "3.5"
 
-Set-Location TruthLens
+Set-Location (Join-Path $repoRoot 'TruthLens')
 python -m uvicorn src.api_server:app --host 127.0.0.1 --port 8002
 ```
 
@@ -261,7 +262,7 @@ The backend runs at:
 
 `http://127.0.0.1:8002`
 
-For macOS/Linux, activate the virtual environment using:
+For macOS/Linux, activate the virtual environment from the repository root using:
 
 ```bash
 source .venv/bin/activate
@@ -276,10 +277,11 @@ export TRUTHLENS_PELLA_MIN_RAM_GB=3.5
 
 ### 2. Frontend Setup
 
-Open a new terminal:
+Open a second terminal in the repository and discover its root:
 
 ```powershell
-Set-Location 'C:\Users\adora\DeepfakeLab\TruthLens\frontend'
+$repoRoot = (git rev-parse --show-toplevel).Trim()
+Set-Location (Join-Path $repoRoot 'TruthLens/frontend')
 ```
 
 Install frontend dependencies:

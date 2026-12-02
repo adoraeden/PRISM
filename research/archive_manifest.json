@@ -1,0 +1,120 @@
+{
+  "archive": "PRISM research artifacts",
+  "files": [
+    {
+      "path": "research/experiments/model_a_b/genimage_400_sample/model_comparison.json",
+      "size_bytes": 9939,
+      "sha256": "2332965efcc471d48ac6ce493e1f9017b820171752e93a85770db022a0017711"
+    },
+    {
+      "path": "research/experiments/model_a_b/genimage_400_sample/per_generator_metrics.csv",
+      "size_bytes": 1435,
+      "sha256": "3cd7035d7a1d8c90b17c79e7300ec9822140d911f8164e5305f5175894cfe335"
+    },
+    {
+      "path": "research/experiments/model_a_b/genimage_400_sample/per_image_predictions.csv",
+      "size_bytes": 41419,
+      "sha256": "403c9644d834bd1fe3167ab4dc293d6a8d030e6242e1d672ad9fefc1e89366e0"
+    },
+    {
+      "path": "research/experiments/model_b/cifake_official_test/official_test_results.json",
+      "size_bytes": 583,
+      "sha256": "8fe04c5b04fa2ed5db41c19a14058436cddccca74cb7937efefe764e88cbb65b"
+    },
+    {
+      "path": "research/experiments/model_b/cifake_official_test/training_history.csv",
+      "size_bytes": 472,
+      "sha256": "fe73c0bf67fd9a003e4f31b5a8f5e3d03a6bb315b4fcc71d50b5b5a71fcf7e5d"
+    },
+    {
+      "path": "research/experiments/model_b/preprocessing_robustness/per_image_predictions.csv",
+      "size_bytes": 135494,
+      "sha256": "c67c9775db965a760749abff3673997ff2d8acd4ddfc7f00bfce0ae5adf56166"
+    },
+    {
+      "path": "research/experiments/model_b/preprocessing_robustness/preprocessing_summary.json",
+      "size_bytes": 1873,
+      "sha256": "21ef08e310e3134d4405b5ebb5b168fcfd189a0bc54f2a3711177654cd43c9da"
+    },
+    {
+      "path": "research/experiments/model_c/evaluation/cifake_predictions.csv",
+      "size_bytes": 310164,
+      "sha256": "76fcdf67c2cc4118fd04ca2848c47ba254cbb49c4b680890c87a6731f7cb07b7"
+    },
+    {
+      "path": "research/experiments/model_c/evaluation/false_negatives.csv",
+      "size_bytes": 68464,
+      "sha256": "dcafb93925cbefcee5643ea7e5f05a143477812ffd27e6cfcc051036f7adc617"
+    },
+    {
+      "path": "research/experiments/model_c/evaluation/final_evaluation.json",
+      "size_bytes": 3328,
+      "sha256": "512ed96c925021561726d56bc5eab6574b7264cc001905cc4e11a8a5663fe957"
+    },
+    {
+      "path": "research/experiments/model_c/evaluation/genimage_predictions.csv",
+      "size_bytes": 70485,
+      "sha256": "4cc9c61e8eaa4cc4ade80cb33c3880dd920365da4a30545a24851e4a28cb2978"
+    },
+    {
+      "path": "research/experiments/model_c/training/Model_C_optimized_recovery.py",
+      "size_bytes": 18729,
+      "sha256": "1647c9a86e1991abcf9aba280b1f58a887ea0055fefc8ecdc179b2c4eac8d986"
+    },
+    {
+      "path": "research/experiments/model_c/training/run_info.json",
+      "size_bytes": 341,
+      "sha256": "de087566a757a46f53cc953abbb4f8a9b89c2ad489d11b96c6ace98206a9dc8b"
+    },
+    {
+      "path": "research/experiments/model_c/training/training_history.csv",
+      "size_bytes": 1911,
+      "sha256": "a178211c5146ab5197aec3350c2b027d7bb3c430f97b93fbddd4d311b08d3034"
+    },
+    {
+      "path": "research/figures/model_a_b/genimage_failure_contact_sheets/both_correct.png",
+      "size_bytes": 5965623,
+      "sha256": "cd43ff4fa45e2f0f15f2cc46eb69737ec1fa92688c020ea2d026fa818f9d78b6"
+    },
+    {
+      "path": "research/figures/model_a_b/genimage_failure_contact_sheets/both_wrong.png",
+      "size_bytes": 8856960,
+      "sha256": "75ada3b582f9ed2c919cbc4fa97b4cc1a4f883530dc5f58bbb2f7ae8c43e9d5d"
+    },
+    {
+      "path": "research/figures/model_a_b/genimage_failure_contact_sheets/only_model_a_correct.png",
+      "size_bytes": 2985301,
+      "sha256": "ba772acfb23c30f080b4ecc58788fdca6de16db202e81e6313ac455784281833"
+    },
+    {
+      "path": "research/figures/model_a_b/genimage_failure_contact_sheets/only_model_b_correct.png",
+      "size_bytes": 8258836,
+      "sha256": "bebb1b41781dc2900655658607b63bbffd9fcf74c100ff6443b9b32ad520b6d7"
+    },
+    {
+      "path": "research/figures/model_a_b/genimage_stratified_contact_sheets/both_correct.png",
+      "size_bytes": 8004811,
+      "sha256": "dbd0f50eeb746e6e1df8f2e9980f7a62900e73e2325452c53de2ee4dd8544d5a"
+    },
+    {
+      "path": "research/figures/model_a_b/genimage_stratified_contact_sheets/both_wrong.png",
+      "size_bytes": 9286104,
+      "sha256": "d57fa614d7f838ecac6fc04b9494d34ffd43ec6b6af60fc4f1f4cc95934202dc"
+    },
+    {
+      "path": "research/figures/model_a_b/genimage_stratified_contact_sheets/only_model_a_correct.png",
+      "size_bytes": 2924372,
+      "sha256": "43a0be5668eccf9c2a9fe13af85932540fa70d33797646dc6d2f55802c395e55"
+    },
+    {
+      "path": "research/figures/model_a_b/genimage_stratified_contact_sheets/only_model_b_correct.png",
+      "size_bytes": 7215000,
+      "sha256": "f0dbf58c206486663db2b2e4a7ad3e45892cb82129f5ca4ebabe6607f4578af9"
+    },
+    {
+      "path": "research/notebooks/TruthLens_First_Model_Training.ipynb",
+      "size_bytes": 267076,
+      "sha256": "633f1975456a8d699ca946b007c4a99dbee7a07d56b9357d2cacdf3e61ba83e8"
+    }
+  ]
+}

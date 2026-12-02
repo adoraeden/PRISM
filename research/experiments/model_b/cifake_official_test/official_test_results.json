@@ -1,0 +1,30 @@
+{
+  "dataset": "CIFAKE official test split",
+  "checkpoint": "checkpoint archived separately",
+  "checkpoint_epoch": 6,
+  "threshold": 0.5,
+  "image_size": 64,
+  "device": "cuda",
+  "metrics": {
+    "total_images": 20000,
+    "accuracy": 0.95605,
+    "precision": 0.9604240282685512,
+    "recall": 0.9513,
+    "f1_score": 0.9558402411454409,
+    "confusion_matrix": [
+      [
+        9608,
+        392
+      ],
+      [
+        487,
+        9513
+      ]
+    ],
+    "class_mapping": {
+      "negative": "REAL",
+      "positive": "FAKE"
+    },
+    "test_loss": 0.11370060731172561
+  }
+}
