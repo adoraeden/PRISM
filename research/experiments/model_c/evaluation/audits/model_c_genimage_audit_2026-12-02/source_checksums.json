@@ -1,0 +1,14 @@
+{
+    "manifest": {
+        "path": "/content/drive/MyDrive/PRISM-results/model_c_combined_dataset/manifests/genimage_test.csv",
+        "sha256": "8ba9f212540ffb5b8ad881260d3a22d3bbe3c41106684fa806221bf2338c393e"
+    },
+    "predictions": {
+        "path": "/content/drive/MyDrive/PRISM-results/model_c_colab_rerun/evaluation/genimage_predictions.csv",
+        "sha256": "4cc9c61e8eaa4cc4ade80cb33c3880dd920365da4a30545a24851e4a28cb2978"
+    },
+    "evaluation_report": {
+        "path": "/content/drive/MyDrive/PRISM-results/model_c_colab_rerun/evaluation/model_c_final_evaluation.json",
+        "sha256": "512ed96c925021561726d56bc5eab6574b7264cc001905cc4e11a8a5663fe957"
+    }
+}
