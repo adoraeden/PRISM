@@ -71,3 +71,30 @@ image generators or real-world deepfakes.
 - genimage_generator_metrics_audit.csv
 - source_checksums.json
 - AUDIT_NOTES.md
+
+## Follow-up: Rebuilt cache mapping (2026-12-02)
+
+A temporary GenImage test cache was rebuilt from the original 4,800-image
+evaluation manifest. The accompanying
+`cache_rebuild_manifest_2026-12-02.csv` records the relationship between
+each manifest row, its original Drive image path, and its newly rebuilt
+temporary cache path. It also records the label, generator name, and
+file size.
+
+Integrity checks on this mapping confirmed:
+
+- 4,800 rows.
+- 4,800 unique original image paths.
+- 4,800 unique rebuilt cache paths.
+- 600 images for each of the eight generator groups.
+- All expected mapping columns are present.
+
+**Scope limitation:** This mapping documents a newly rebuilt cache. It
+does not establish which exact cached files were consumed by the original
+GenImage evaluation run, because the original temporary cache and its
+row-to-file mapping were not preserved. Therefore, this follow-up does
+not retroactively verify prediction-to-source-image alignment or validate
+the provisional per-generator metrics from that earlier run.
+
+No model retraining or new evaluation was performed as part of this
+cache-rebuild follow-up.
